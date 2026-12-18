@@ -1,0 +1,21 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# env and secrets
+.env*
+*.pem
+
+# local tooling and scratch copies
+.claude/
+_pasted/
+_originals/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
